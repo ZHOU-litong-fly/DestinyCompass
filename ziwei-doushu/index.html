@@ -51,9 +51,42 @@ h2{font-size:18px;margin:0 0 16px;color:var(--gold)}.formgrid{display:grid;grid-
 details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--gold)}pre{white-space:pre-wrap;word-break:break-word;color:#c8d5e8;font-size:12px;max-height:400px;overflow:auto}.footer{text-align:center;color:#8492a8;font-size:12px;padding:20px 4px}
 .compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.compare-side{min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px;background:#0c1728}.compare-side h3{color:var(--gold);font-size:17px;margin:0 0 12px}.compare-side h4{font-size:14px;color:var(--muted);margin:14px 0 8px}.compare-side .palace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.test-row{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px;overflow-wrap:anywhere}.test-row.pass strong{color:#9de0ad}.test-row.fail strong{color:#ffb7b7}@media(max-width:700px){.compare-grid{grid-template-columns:1fr}.compare-side .palace-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:390px){.compare-side .palace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.wrap{padding:12px 10px 28px}.card{padding:15px}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.summary{grid-template-columns:repeat(2,minmax(0,1fr))}.palace-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.palace{padding:8px;min-height:130px}.palace .name{font-size:12px}.stars{font-size:12px}.center{min-height:100px;font-size:11px}}
 @media(max-width:390px){.palace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.formgrid{grid-template-columns:1fr}.hero h1{letter-spacing:2px}}
+
+/* Taoist opening sequence */
+#daoIntro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#1d2828 0%,#101918 42%,#080d0e 100%);color:#e8d7ad;opacity:1;visibility:visible;transition:opacity .9s ease,visibility .9s ease}
+#daoIntro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+#daoIntro .intro-aura{position:absolute;width:min(82vw,620px);aspect-ratio:1;border:1px solid rgba(202,170,105,.18);border-radius:50%;box-shadow:0 0 70px rgba(197,164,99,.09),inset 0 0 70px rgba(197,164,99,.07);animation:intro-turn 28s linear infinite}
+#daoIntro .intro-aura:before,#daoIntro .intro-aura:after{content:"";position:absolute;inset:8%;border:1px solid rgba(202,170,105,.13);border-radius:50%;transform:rotate(45deg) scaleX(.72)}
+#daoIntro .intro-aura:after{inset:17%;transform:rotate(-45deg) scaleX(.72);border-style:dashed}
+#daoIntro .intro-mist{position:absolute;inset:-20%;background:radial-gradient(ellipse at 22% 68%,rgba(159,177,158,.12),transparent 28%),radial-gradient(ellipse at 76% 32%,rgba(187,160,111,.10),transparent 26%),radial-gradient(ellipse at 50% 90%,rgba(102,131,123,.13),transparent 32%);filter:blur(24px);animation:intro-mist 8s ease-in-out infinite alternate}
+#daoIntro .intro-mountains{position:absolute;left:0;right:0;bottom:0;height:36%;opacity:.38;background:linear-gradient(180deg,transparent,rgba(4,9,10,.4)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 360' preserveAspectRatio='none'%3E%3Cpath fill='%23374640' d='M0 280 120 170 190 230 310 80 430 220 560 110 690 245 830 70 960 220 1080 130 1200 250V360H0Z'/%3E%3Cpath fill='%231b2927' d='m0 310 170-90 130 55 160-120 150 140 160-100 140 95 140-80 150 70v80H0Z'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat}
+#daoIntro .intro-content{position:relative;z-index:2;text-align:center;padding:24px 20px 56px;width:100%;animation:intro-content-in 1.2s ease both}
+#daoIntro .intro-seal{width:46px;height:46px;margin:0 auto 28px;border:1px solid rgba(211,180,119,.65);border-radius:50%;display:grid;place-items:center;color:#d9bd83;font-family:serif;font-size:23px;box-shadow:0 0 24px rgba(201,170,110,.12)}
+#daoIntro .intro-line{margin:13px 0;font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(27px,6vw,43px);font-weight:400;letter-spacing:.28em;text-indent:.28em;line-height:1.45;color:#e7d7b5;text-shadow:0 0 22px rgba(220,190,130,.22);opacity:0;animation:intro-line-in .9s ease forwards}
+#daoIntro .intro-line:nth-of-type(2){animation-delay:.55s}
+#daoIntro .intro-line:nth-of-type(3){animation-delay:1.45s}
+#daoIntro .intro-line:nth-of-type(4){animation-delay:2.35s}
+#daoIntro .intro-rule{width:74px;height:1px;margin:25px auto;background:linear-gradient(90deg,transparent,#c7a66b,transparent);opacity:0;animation:intro-line-in 1s 3.15s ease forwards}
+#daoIntro .intro-subtitle{font-size:11px;letter-spacing:.45em;text-indent:.45em;color:rgba(218,202,166,.62);opacity:0;animation:intro-line-in 1s 3.4s ease forwards}
+#daoIntro .intro-skip{position:absolute;z-index:3;bottom:max(28px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:9px 18px;border:1px solid rgba(211,190,147,.3);border-radius:24px;background:rgba(10,17,17,.32);color:rgba(226,211,180,.72);font-size:12px;letter-spacing:.12em}
+@keyframes intro-turn{to{transform:rotate(360deg)}}
+@keyframes intro-mist{from{transform:translate3d(-2%,1%,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.08)}}
+@keyframes intro-content-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes intro-line-in{from{opacity:0;transform:translateY(12px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@media(max-width:390px){#daoIntro .intro-aura{width:94vw}#daoIntro .intro-content{padding-bottom:62px}#daoIntro .intro-line{letter-spacing:.2em;text-indent:.2em}}
+@media(prefers-reduced-motion:reduce){#daoIntro .intro-aura,#daoIntro .intro-mist,#daoIntro .intro-content,#daoIntro .intro-line,#daoIntro .intro-rule,#daoIntro .intro-subtitle{animation:none;opacity:1}#daoIntro{transition:none}}
 </style>
 </head>
-<body><main class="wrap">
+<body>
+<div id="daoIntro" role="dialog" aria-label="命运罗盘开场动画" aria-modal="true">
+ <div class="intro-mist"></div><div class="intro-aura"></div><div class="intro-mountains"></div>
+ <div class="intro-content"><div class="intro-seal">道</div>
+  <div class="intro-line">大道五十</div><div class="intro-line">天衍四九</div><div class="intro-line">人遁其一</div>
+  <div class="intro-rule"></div><div class="intro-subtitle">命 运 罗 盘 · 观 象 寻 理</div>
+ </div>
+ <button class="intro-skip" id="skipDaoIntro" type="button">进入命盘　·　跳过</button>
+</div>
+<main class="wrap">
 <header class="hero"><div class="seal">传统命理 · 排盘工具</div><h1>紫微斗数</h1><p>输入出生资料，生成十二宫命盘与基础星盘信息</p></header>
 <section class="card"><h2>出生资料</h2>
 <form id="chartForm"><div class="formgrid">
@@ -88,6 +121,9 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;c
 </section>
 <footer class="footer">仅供传统文化学习与娱乐参考，不构成对现实人生的确定性预测。<br>《天纪》规则实验引擎 · 通用传统独立实验引擎</footer>
 </main>
+<script>
+(()=>{const layer=document.getElementById('daoIntro');const skip=document.getElementById('skipDaoIntro');if(!layer)return;let closed=false;const close=()=>{if(closed)return;closed=true;layer.classList.add('is-leaving');document.body.style.overflow='';window.setTimeout(()=>layer.remove(),950)};document.body.style.overflow='hidden';skip?.addEventListener('click',close);window.setTimeout(close,5600);})();
+</script>
 <script type="module">
 const $=id=>document.getElementById(id);
 const calendar=$('calendar'); function updateCalendarInput(){const lunar=calendar.value==='lunar';$('leapWrap').hidden=!lunar;$('leapRuleWrap').hidden=!lunar;document.querySelector('label[for="birthDate"]').textContent=lunar?'农历出生日期（YYYY-MM-DD）':'公历出生日期';$('birthDate').type=lunar?'text':'date';$('birthDate').placeholder=lunar?'例如：1990-02-30':'';$('birthDate').inputMode=lunar?'numeric':'text';} calendar.addEventListener('change',updateCalendarInput);
