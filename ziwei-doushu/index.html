@@ -46,6 +46,17 @@ h2{font-size:18px;margin:0 0 16px;color:var(--gold)}.formgrid{display:grid;grid-
 @media(max-width:700px){.traditional-chart{grid-template-rows:repeat(4,minmax(105px,auto));gap:3px;padding:3px}.trad-cell{padding:6px 4px}.trad-cell .trad-title{font-size:11px;display:block}.trad-cell .trad-stembranch{display:block;margin-top:2px;font-size:10px}.trad-cell .trad-major{font-size:11px;margin-top:5px;line-height:1.5}.trad-cell .trad-minor{font-size:10px;line-height:1.45;margin-top:3px}.trad-sihua span{font-size:9px;padding:1px 3px}.trad-center{padding:7px}.trad-center h3{font-size:14px;letter-spacing:1px}.trad-center .center-person{font-size:11px;margin-bottom:4px}.trad-center .center-meta{font-size:9px;line-height:1.5}.trad-center .center-pill{font-size:9px;padding:1px 4px}.trad-legend{gap:8px;font-size:10px}}
 @media(max-width:390px){.traditional-chart{grid-template-rows:repeat(4,minmax(88px,auto))}.trad-cell{padding:4px 3px}.trad-cell .trad-title{font-size:10px}.trad-cell .trad-stembranch{font-size:9px}.trad-cell .trad-major{font-size:10px;line-height:1.4}.trad-cell .trad-minor{font-size:9px;line-height:1.35}.trad-center h3{font-size:12px}.trad-center .center-meta{font-size:8px}}
 .palace-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.palace{min-height:142px;border:1px solid #4a5b72;border-radius:10px;padding:10px;background:linear-gradient(160deg,#182941,#101c2e);overflow-wrap:anywhere}.palace .name{font-weight:700;color:var(--gold);font-size:14px;display:flex;justify-content:space-between;gap:4px}.palace .branch{font-size:11px;color:var(--muted)}.stars{font-size:13px;line-height:1.8;margin-top:8px}.major{color:#f3d28b}.minor{color:#c9d8ee}.tags{font-size:11px;color:#eaa5a5;margin-top:6px}.center{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px dashed #65748a;border-radius:10px;padding:14px;color:var(--muted);font-size:13px;min-height:142px}
+.analysis-section{margin:14px 0 18px;padding:15px;border:1px solid rgba(201,170,110,.22);border-radius:14px;background:linear-gradient(145deg,rgba(18,30,48,.82),rgba(8,17,31,.54));min-width:0;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.analysis-section-head{display:flex;align-items:center;gap:12px;padding-bottom:11px;border-bottom:1px solid rgba(201,170,110,.16);margin-bottom:10px}
+.analysis-art{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;color:#d9bd83;background:radial-gradient(circle,rgba(201,170,110,.12),rgba(201,170,110,.015) 70%);border-radius:50%}
+.analysis-art svg{width:100%;height:100%}
+.analysis-kicker{display:block;font-size:9px;letter-spacing:.17em;color:#9eaaad;margin-bottom:3px}
+.analysis-section-head h4,.analysis-fortune h4{font-size:15px;color:var(--gold);margin:0}
+.analysis-section-body p{font-size:13px;line-height:1.85;color:#d6deea;margin:8px 0}
+.analysis-fortune{margin:18px 0;padding:20px 16px;text-align:center;border:1px solid rgba(211,180,119,.38);border-radius:14px;background:radial-gradient(ellipse at 50% 0%,rgba(201,170,110,.13),transparent 72%),rgba(8,17,31,.6)}
+.analysis-fortune>strong{display:block;font-family:serif;font-size:22px;letter-spacing:.08em;color:#f0d69b;margin:12px 0}
+.analysis-fortune .panel-source{font-size:11px;color:var(--muted);line-height:1.7}
+@media(max-width:390px){.analysis-section{padding:12px;margin:11px 0 14px}.analysis-art{width:50px;height:50px;flex-basis:50px}.analysis-section-body p{font-size:13px;line-height:1.8}}
 .combo-section{margin:12px 0}.combo-card{border:1px solid var(--line);border-radius:9px;padding:11px;margin:9px 0;background:rgba(8,17,31,.36);min-width:0}.combo-card h4,.combo-section>h4{color:var(--gold);font-size:13px;margin:0 0 7px}.combo-card p{margin:6px 0;font-size:13px}.combo-card strong{color:#f1ddb0}.combo-stars{color:var(--muted);font-size:11px!important}.combo-card .relation-tags{margin:7px 0}.combo-card .relation-tags span{overflow-wrap:anywhere}
 .limit-controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:8px 0 14px}.limit-controls .field{width:min(240px,100%)}.limit-result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.limit-item{border:1px solid var(--line);background:#0c1728;border-radius:10px;padding:12px;min-width:0}.limit-item h3{font-size:14px;color:var(--gold);margin:0 0 6px}.limit-item strong{display:block;font-size:18px;overflow-wrap:anywhere}.limit-item p{font-size:12px;color:var(--muted);margin:5px 0 0}.annual-palace-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:12px}.annual-palace{padding:7px;border:1px solid #40516a;border-radius:7px;font-size:12px;overflow-wrap:anywhere}.annual-palace strong{display:block;color:var(--gold)}.limit-note{font-size:12px;color:var(--muted);margin-top:12px}.limit-error{color:#ffb7b7;font-size:13px}@media(max-width:700px){.limit-result-grid{grid-template-columns:1fr}.annual-palace-list{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:390px){.annual-palace-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--gold)}pre{white-space:pre-wrap;word-break:break-word;color:#c8d5e8;font-size:12px;max-height:400px;overflow:auto}.footer{text-align:center;color:#8492a8;font-size:12px;padding:20px 4px}
@@ -266,6 +277,7 @@ async function renderComprehensiveAnalysis(chart,form){
  const elementText=chars.length===8?'四柱表层五行统计为：'+ordered.map(([k,v])=>k+' '+v+'处').join('、')+'。':'当前没有读取到完整四柱，暂时不能统计五行表层分布。';
  const caveat='这只是把四个天干和四个地支的本气做简单计数，没有纳入地支藏干、月令旺衰、通根、合冲刑会及日主强弱。因此某行表层未出现，不等于命局真正缺这一行，更不等于它就是喜用神；判断应该补什么，需要完整八字分析，不能仅凭数量决定佩戴物。';
  const para=t=>'<p>'+escapeHTML(t)+'</p>';
+ const sectionCard=(title,sub,glyph,body)=>'<section class="analysis-section"><div class="analysis-section-head"><div class="analysis-art" aria-hidden="true"><svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="31" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="36" cy="36" r="24" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-dasharray="2 4"/><path d="M36 4V13M36 59V68M4 36H13M59 36H68" stroke="currentColor" stroke-opacity=".45"/><text x="36" y="44" text-anchor="middle" font-size="25" fill="currentColor" font-family="serif">'+glyph+'</text></svg></div><div><span class="analysis-kicker">'+sub+'</span><h4>'+title+'</h4></div></div><div class="analysis-section-body">'+body+'</div></section>';
  const system=form.system==='compare'?'双体系对比':form.system==='traditional'?'通用传统实验体系':'《天纪》规则实验体系';
  const sihua=ps.flatMap(p=>list(get(p,['sihua','transformations','四化'],[])).map(x=>palaceName(p)+'：'+(typeof x==='string'?x:(textValue(get(x,['type','name'],''))+' '+textValue(get(x,['star','星名'],'')).trim()).trim())));
  let narrative='';
@@ -277,7 +289,14 @@ async function renderComprehensiveAnalysis(chart,form){
   const p4='在人际、家庭和日常处事上，夫妻宫星曜为'+compact(relationship)+'，可作为观察亲密关系中沟通、期待和分工的线索；福德宫星曜为'+compact(wellbeing)+'，可辅助理解自己如何恢复精力、怎样面对压力。其余宫位也应一并参考：兄弟宫看同辈互助，子女宫看照顾与创造性投入，交友宫看团队和朋友圈，田宅宫看家庭居住与长期积累，父母宫看长辈、上级及制度资源，疾厄宫只是传统身心主题而非医学判断。落到现实中，尽量把期待、分工、期限说清楚，不用猜测代替沟通；压力积累时及时求助并安排休息。';
   const p5='八字部分将另行结合日主、月令、藏干和干支关系进行判断，不再把四柱中某个五行出现次数少或没有出现，直接当成命局缺项。';
   const p6='自身调整方面，建议把性格分析中提到的优势转成稳定习惯，把容易失衡的地方转成可检查的动作：每天确认最重要的目标，执行中主动同步进度与风险，沟通时减少含糊表达，重大决定保留复核时间，并定期复盘自己的行为细节。外部辅助要等八字结构分析判断出较有利的五行方向后，再谨慎选择颜色、材质和生活环境作为象征提醒；不为了凑齐五行而盲目购买饰品。';
-  narrative=[p1,p2,p3,p4,p5,p6].map(para).join('');
+  narrative=[
+   sectionCard('性格底色与人生主轴','PERSONALITY · 命宫 / 身宫','人',para(p1)),
+   sectionCard('优势与需要留意的倾向','STRENGTHS · 优势 / 提醒','衡',para(p2)),
+   sectionCard('事业发展与职业方向','CAREER · 官禄 / 财帛','业',para(p3)),
+   sectionCard('人际关系与家庭相处','RELATIONSHIPS · 夫妻 / 福德','缘',para(p4)),
+   sectionCard('阶段运势与时间节奏','TIMING · 大限 / 流年','时',para(p5)),
+   sectionCard('可执行的自我调整','ACTION · 行动建议','行',para(p6))
+  ].join('');
  }else narrative=para('当前命宫星曜信息不足，无法负责任地生成性格与事业方向判断。请先确认排盘结果完整，再生成综合解读。');
  let limits='';
  try{if(chart.limitContext){const {calculateLifeLimits}=await import('./engines/life-limits.js?v=20261030-3');const y=Number(document.getElementById('targetLunarYear')?.value||new Date().getFullYear());const l=calculateLifeLimits({...chart.limitContext,targetLunarYear:y});limits=para('从时间阶段看，当前大限为'+(l.major.active?l.major.startAge+'至'+l.major.endAge+'虚岁，落在'+l.major.palaceName:'尚未进入起限年龄')+'；'+y+'年流年命宫在'+l.annual.mingBranch+'，小限在'+l.minor.branch+'。可把这些位置当作阶段性复盘的提醒，提前检查工作安排、家庭责任、财务计划和身心节奏；此处采用项目实验口径，存在流派差异，不代表某件事必然发生。');}}catch(e){limits=para('大限流年资料暂不可用：'+(e.message||String(e)));}
@@ -353,7 +372,14 @@ async function renderComprehensiveAnalysis(chart,form){
 
 
    const crossNarrative='把两套体系放在一起看：紫微部分，命宫主星为'+compact(ziweiMingStars)+'，官禄宫主星为'+compact(ziweiCareerStars)+'；八字部分，日主为'+dm.stem+'（'+dm.element+'），十神结构中较常出现的是'+tenGodSummary+'。紫微命宫偏向描述传统象义中的处事风格，八字日主与十神则从五行生克关系观察资源、表达、规则与现实事务，两者不是同一套分类，不能机械地一一对应。'+(ziweiBureauElement!=='未提供'?'本盘紫微五行局为'+ziweiBureauElement+'，日主五行属'+dm.element+'；五行局是紫微安星基础参数，不等于八字喜用神，不能因为两者相同或相生就直接判定吉利。':'紫微引擎未返回五行局元素，因此不强行比较两套五行。')+'若两边都提示某种能力值得发展，可以把它当成一个现实观察假设；若两边结论不同，应保留差异，回到实际工作表现、长期反馈和个人选择验证，而不是挑选听起来更顺耳的一套。结合目前资料，较稳妥的落点是：把命宫星曜所提示的优势转化为具体工作习惯，再用八字十神结构提醒自己平衡表达、协作、规则和资源管理。';
-   const baziHtml='<div class="combo-card"><h4>八字五行结构 · 日主与喜用方向初判</h4>'+para('先解释四柱结构：'+baziNarrative)+para('再看日主力量：'+strengthNarrative)+para('五行表层情况：'+Object.entries(dm.score).map(([k,v])=>k+' '+v.toFixed(1)).join('、')+'；'+missingNote)+para('干支互动：'+interactionsNarrative)+para('紫微与八字交叉观察：'+crossNarrative)+para('适合探索的职业方向：'+careerNarrative)+para('身体健康方面的传统提醒：'+healthNarrative)+para('可能有利的五行方向：'+usefulNarrative)+para('自身调整建议：'+actionNarrative)+para('外部辅助建议：'+adviceText)+para(caveatText)+para('以上手串、颜色、材质和环境布置只适合作为传统文化象征或行为提醒，没有科学证据证明能够改运、治疗疾病或替代现实决策。')+'</div><div class="combo-card"><h4>一句话运势总结</h4><p><strong style="font-size:18px;color:var(--gold)">'+escapeHTML(fortuneLine)+'</strong></p><p class="panel-source">这句话是根据当前实验模型的日主强弱倾向生成的文化化总结，用作提醒，不代表未来必然发生的结果。</p></div>';
+   const baziHtml=
+    sectionCard('八字结构与日主特征','BAZI · 四柱 / 日主','命',para('先解释四柱结构：'+baziNarrative)+para('再看日主力量：'+strengthNarrative))+
+    sectionCard('五行分布与干支互动','FIVE ELEMENTS · 五行 / 合冲','五',para('五行表层情况：'+Object.entries(dm.score).map(([k,v])=>k+' '+v.toFixed(1)).join('、')+'；'+missingNote)+para('干支互动：'+interactionsNarrative))+
+    sectionCard('紫微与八字交叉观察','CROSS READING · 双体系','合',para(crossNarrative))+
+    sectionCard('职业探索与发展建议','CAREER PATH · 职业方向','职',para(careerNarrative))+
+    sectionCard('身体与生活习惯提醒','WELLBEING · 传统文化提醒','养',para(healthNarrative))+
+    sectionCard('有利方向与日常调整','DAILY PRACTICE · 五行 / 行动','修',para('可能有利的五行方向：'+usefulNarrative)+para('自身调整建议：'+actionNarrative)+para('外部辅助建议：'+adviceText)+para(caveatText)+para('以上手串、颜色、材质和环境布置只适合作为传统文化象征或行为提醒，没有科学证据证明能够改运、治疗疾病或替代现实决策。'))+
+    '<section class="analysis-fortune"><span class="analysis-kicker">ONE-LINE SUMMARY · 一句话</span><h4>本命提示</h4><strong>'+escapeHTML(fortuneLine)+'</strong><p class="panel-source">这句话是根据当前实验模型的日主强弱倾向生成的文化化总结，用作提醒，不代表未来必然发生的结果。</p></section>';
    panel.insertAdjacentHTML('beforeend',baziHtml);
   }else{
    panel.insertAdjacentHTML('beforeend','<div class="combo-card"><h4>八字五行结构</h4><p>当前排盘结果未提供完整四柱，暂时无法分析日主、月令和喜用方向。请确认四柱信息完整后再试。</p></div>');
