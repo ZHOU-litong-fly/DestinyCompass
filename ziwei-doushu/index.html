@@ -69,7 +69,7 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;c
 #daoIntro .intro-aura{position:absolute;width:min(82vw,620px);aspect-ratio:1;border:1px solid rgba(202,170,105,.18);border-radius:50%;box-shadow:0 0 70px rgba(197,164,99,.09),inset 0 0 70px rgba(197,164,99,.07);animation:intro-turn 28s linear infinite}
 #daoIntro .intro-aura:before,#daoIntro .intro-aura:after{content:"";position:absolute;inset:8%;border:1px solid rgba(202,170,105,.13);border-radius:50%;transform:rotate(45deg) scaleX(.72)}
 #daoIntro .intro-aura:after{inset:17%;transform:rotate(-45deg) scaleX(.72);border-style:dashed}
-#daoIntro .intro-bagua{position:absolute;z-index:1;width:min(88vw,660px);height:auto;aspect-ratio:1;overflow:visible;opacity:.68;filter:drop-shadow(0 0 8px rgba(201,170,110,.12));animation:intro-bagua-turn 90s linear infinite}
+#daoIntro .intro-bagua{position:absolute;z-index:1;width:min(92vw,690px);height:auto;aspect-ratio:1;overflow:visible;opacity:.78;filter:drop-shadow(0 0 9px rgba(201,170,110,.16));animation:intro-bagua-turn 90s linear infinite}
 @keyframes intro-bagua-turn{to{transform:rotate(360deg)}}
 #daoIntro .intro-mist{position:absolute;inset:-20%;background:radial-gradient(ellipse at 22% 68%,rgba(159,177,158,.12),transparent 28%),radial-gradient(ellipse at 76% 32%,rgba(187,160,111,.10),transparent 26%),radial-gradient(ellipse at 50% 90%,rgba(102,131,123,.13),transparent 32%);filter:blur(24px);animation:intro-mist 8s ease-in-out infinite alternate}
 #daoIntro .intro-mountains{position:absolute;left:0;right:0;bottom:0;height:36%;opacity:.38;background:linear-gradient(180deg,transparent,rgba(4,9,10,.4)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 360' preserveAspectRatio='none'%3E%3Cpath fill='%23374640' d='M0 280 120 170 190 230 310 80 430 220 560 110 690 245 830 70 960 220 1080 130 1200 250V360H0Z'/%3E%3Cpath fill='%231b2927' d='m0 310 170-90 130 55 160-120 150 140 160-100 140 95 140-80 150 70v80H0Z'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat}
@@ -93,18 +93,37 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;c
 <body>
 <div id="daoIntro" role="dialog" aria-label="命运罗盘开场动画" aria-modal="true">
  <div class="intro-mist"></div><div class="intro-aura"></div>
- <svg class="intro-bagua" viewBox="0 0 600 600" role="img" aria-label="先天八卦图">
-  <circle cx="300" cy="300" r="278" fill="none" stroke="rgba(211,180,119,.38)" stroke-width="1.2"/>
-  <circle cx="300" cy="300" r="246" fill="none" stroke="rgba(211,180,119,.2)" stroke-width="1" stroke-dasharray="2 8"/>
-  <g fill="#d9bd83" font-family="serif" font-size="34" text-anchor="middle" dominant-baseline="middle">
-   <text x="300" y="48">☰</text><text x="478" y="122">☱</text>
-   <text x="552" y="300">☲</text><text x="478" y="478">☳</text>
-   <text x="300" y="552">☴</text><text x="122" y="478">☵</text>
-   <text x="48" y="300">☶</text><text x="122" y="122">☷</text>
+ <svg class="intro-bagua" viewBox="0 0 600 600" role="img" aria-label="传统太极八卦图">
+  <defs>
+   <g id="yao-yang" stroke="#d9bd83" stroke-width="7" stroke-linecap="square" fill="none">
+    <path d="M-28 0H28"/>
+   </g>
+   <g id="yao-yin" stroke="#d9bd83" stroke-width="7" stroke-linecap="square" fill="none">
+    <path d="M-28 0H-7 M7 0H28"/>
+   </g>
+   <radialGradient id="bagua-glow"><stop offset="0" stop-color="#d9bd83" stop-opacity=".15"/><stop offset="1" stop-color="#d9bd83" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="282" fill="none" stroke="rgba(211,180,119,.42)" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="254" fill="none" stroke="rgba(211,180,119,.22)" stroke-width="1" stroke-dasharray="2 7"/>
+  <circle cx="300" cy="300" r="205" fill="none" stroke="rgba(211,180,119,.17)" stroke-width="1"/>
+  <circle cx="300" cy="300" r="105" fill="url(#bagua-glow)"/>
+  <!-- Eight trigrams, each formed from three solid or broken yao lines -->
+  <g opacity=".88">
+   <g transform="translate(300 61)"><use href="#yao-yang" y="-15"/><use href="#yao-yang"/><use href="#yao-yang" y="15"/></g>
+   <g transform="translate(469 131) rotate(45)"><use href="#yao-yang" y="-15"/><use href="#yao-yang"/><use href="#yao-yin" y="15"/></g>
+   <g transform="translate(539 300) rotate(90)"><use href="#yao-yang" y="-15"/><use href="#yao-yin"/><use href="#yao-yang" y="15"/></g>
+   <g transform="translate(469 469) rotate(135)"><use href="#yao-yang" y="-15"/><use href="#yao-yin"/><use href="#yao-yin" y="15"/></g>
+   <g transform="translate(300 539) rotate(180)"><use href="#yao-yin" y="-15"/><use href="#yao-yang"/><use href="#yao-yang" y="15"/></g>
+   <g transform="translate(131 469) rotate(225)"><use href="#yao-yin" y="-15"/><use href="#yao-yang"/><use href="#yao-yin" y="15"/></g>
+   <g transform="translate(61 300) rotate(270)"><use href="#yao-yin" y="-15"/><use href="#yao-yin"/><use href="#yao-yang" y="15"/></g>
+   <g transform="translate(131 131) rotate(315)"><use href="#yao-yin" y="-15"/><use href="#yao-yin"/><use href="#yao-yin" y="15"/></g>
   </g>
-  <g stroke="rgba(211,180,119,.16)" stroke-width="1">
-   <path d="M300 72V88 M528 300H512 M300 528V512 M72 300H88"/>
-   <path d="M139 139L151 151 M461 139L449 151 M461 461L449 449 M139 461L151 449"/>
+  <!-- Taiji symbol -->
+  <g transform="translate(300 300)" opacity=".76">
+   <circle r="72" fill="none" stroke="#d9bd83" stroke-width="2"/>
+   <path d="M0-70A35 35 0 0 1 0 0A35 35 0 0 0 0 70A70 70 0 0 1 0-70Z" fill="#d9bd83"/>
+   <path d="M0-70A35 35 0 0 0 0 0A35 35 0 0 1 0 70A70 70 0 0 0 0-70Z" fill="none" stroke="#d9bd83" stroke-width="1.5"/>
+   <circle cy="-35" r="6" fill="#17211d"/><circle cy="35" r="6" fill="#d9bd83"/>
   </g>
  </svg><div class="intro-mountains"></div>
  <div class="intro-content"><div class="intro-seal">道</div>
